@@ -1,0 +1,5 @@
+o ventilador foi ligado Temp: 36.0
+temperatura normal Temp: 28.0
+temperatura normal Temp: 15.0
+temperatura normal Temp: 29.0
+Erro no Sensor: Sensor enviou valor impossível!

@@ -1,4 +1,12 @@
-package PACKAGE_NAME;
+class LeituraInconsistente extends Exception {
 
-public class exceções {
+    public LeituraInconsistente(String msg) {
+        super(msg);
+    }
+}
+class FalhaNoAtuador extends Exception {
+
+    public FalhaNoAtuador(String msg) {
+        super(msg);
+    }
 }
